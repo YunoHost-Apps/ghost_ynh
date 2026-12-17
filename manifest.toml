@@ -5,7 +5,7 @@ name = "Ghost"
 description.en = "Publishing, memberships, subscriptions and newsletters platform"
 description.fr = "Plateforme d'édition, d'adhésions, d'abonnements et de newsletters"
 
-version = "6.84.0~ynh1"
+version = "6.84.1~ynh1"
 
 maintainers = []
 
@@ -51,8 +51,8 @@ ram.runtime = "1G"
     [resources.sources.main]
     # Unused source, only to trigger the autoupdater
     prefetch = false
-    url = "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.84.0.tar.gz"
-    sha256 = "0581897b0dfecf160660ef3b50157fd3313002ba4034646987e162a11a8f85a8"
+    url = "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.84.1.tar.gz"
+    sha256 = "56307bb43ac21d81d3b3a028e7840950bc370fe1a80318af25d5b1bb3f4bd196"
 
     autoupdate.strategy = "latest_github_release"
 
